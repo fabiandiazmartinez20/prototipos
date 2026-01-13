@@ -1,0 +1,17 @@
+nano .dockerignore
+```
+```
+node_modules
+dist
+.git
+.env
+.env.local
+*.md
+.gitignore
+uploads
+test
+.prettierrc
+.eslintrc.js
+.vscode
+coverage
+mysql_data
